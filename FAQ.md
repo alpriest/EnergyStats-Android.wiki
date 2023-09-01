@@ -19,8 +19,11 @@ Here's a non-exhaustive list:
 - Graphs grouped by unit
 - Custom earnings calculations
 - Custom parameter property sets
-- Home usage on the homepage
 - Better yield tracking
+- Grid import/export on the homepage
+- Inverter name, plant name toggles for the power flow view
+- Touchable stats graph (similar to the parameters graph)
+- Change solar consumption to solar generation
 
 All these features have to be implemented on both iOS and Android so they can take a little while.
 
