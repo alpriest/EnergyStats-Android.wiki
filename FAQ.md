@@ -13,20 +13,15 @@ No. This requires the data to be fetched very frequently for it to be accurate e
 ## I've spotted a bug! What should I do?
 Please email me via the settings page link and let me know as much as you can. e.g. iOS version, device and full details to recreate the issue.
 
-## I've got an idea for a new feature
-Most of the features in the app have come from user suggestions so please email me via the settings page link and I can add it to my list if it's possible.
-
 ## What new features are on your TODO list already?
 Here's a non-exhaustive list:
 
+- Widget
 - Graphs grouped by unit
-- Custom earnings calculations
-- Custom parameter property sets
-- Better yield tracking
-- Grid import/export on the homepage
-- Inverter name, plant name toggles for the power flow view
+- Custom yield calculation
+- Deleting parameter groups
+- Support for routines
 - Touchable stats graph (similar to the parameters graph)
-- Change solar consumption to solar generation
 
 All these features have to be implemented on both iOS and Android so they can take a little while.
 
