@@ -4,7 +4,7 @@ FoxESS has recently made changes to their data access policies, which now limits
 
 If a sufficient number of these information types become available I will be able to update the app.
 
-Unavailable information
+### Unavailable information
 
 | Information | Usage |
 |---|---|
