@@ -1,5 +1,3 @@
-# Unsupported
-
 Energy Stats was built by reverse engineering technologies (APIs) that are used by the FoxESS cloud website and app, in much the same way other 3rd party integrations were built.
 
 FoxESS has recently made changes to their data access policies, which now limits the availability of certain data essential for Energy Stats to operate effectively. They have directed me towards using their OpenAPIs, but these do not currently include key pieces of information listed below. As a result, the functionality of Energy Stats is significantly impacted to the point where it is no longer viable.
