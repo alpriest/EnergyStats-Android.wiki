@@ -1,5 +1,5 @@
 ## Can you make the data update more frequently than every 5 minutes?
-Unfortunately this is controlled by FoxESS only making data snapshots available every 5 minutes. If you want more accurate data then check out [Home Assistant](https://www.home-assistant.io) and the [FoxESS_EM plugin](https://github.com/nathanmarlor/foxess_em). Essentially this means running your own computer at home which will read the data from your inverter every second or so and store it locally. You are then bypassing FoxESS entirely.
+No. This is controlled by FoxESS who only make data snapshots available every 5 minutes. If you want more accurate data then check out [Home Assistant](https://www.home-assistant.io) and the [FoxESS_EM plugin](https://github.com/nathanmarlor/foxess_em). Essentially this means running your own computer at home which will read the data from your inverter every second or so and store it locally. You are then bypassing FoxESS entirely.
 
 ## Why don't the numbers on the power flow add up?
 There are losses in the system which are not available on the FoxESS data feed. E.g. your inverter will use some energy to run which it may take from the Solar/battery feed. If you have greater concerns about the numbers please speak to your installer or ask on one the community or Facebook group.
@@ -10,8 +10,11 @@ FoxESS don't total their data correctly so it shows in the app. For example if y
 ## Could you trigger alerts? e.g. when battery level gets below a specific amount
 No. This requires the data to be fetched very frequently for it to be accurate enough. See Home Assistant above as that has the capability built-in and can send alerts and trigger home automation.
 
+## Could you make my mode schedule change automatically, e.g at a given time?
+No. This requires the app to be constantly running for it to automatically reset the mode at a given time. If the app were to be offline, your phone out of battery etc then it wouldn't be changed. Home Assistant is your best solution for this.
+
 ## I've spotted a bug! What should I do?
-Please email me via the settings page link and let me know as much as you can. e.g. iOS version, device and full details to recreate the issue.
+Please email me via the settings page link and let me know as much as you can. e.g. OS version, device and full details to recreate the issue such as a video.
 
 ## What new features are on your TODO list already?
 Here's a non-exhaustive list:
