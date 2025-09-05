@@ -26,18 +26,6 @@ No. This requires the app to be constantly running for it to automatically reset
 ## I've spotted a bug! What should I do?
 Please email me via the settings page link and let me know as much as you can. e.g. OS version, device and full details to recreate the issue such as a video.
 
-## What new features are on your TODO list already?
-Here's a non-exhaustive list:
-
-- Widget
-- Graphs grouped by unit
-- Custom yield calculation
-- Deleting parameter groups
-- Support for routines
-- Touchable stats graph (similar to the parameters graph)
-
-All these features have to be implemented on both iOS and Android so they can take a little while.
-
 ## I'm a developer and would like to write a new feature
 Great, i'm open for support! Please open a PR with your changes on the [GitHub repository](https://github.com/alpriest/EnergyStats)
 
