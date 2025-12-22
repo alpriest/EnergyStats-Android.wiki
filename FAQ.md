@@ -17,6 +17,9 @@ There are losses in the system which are not available on the FoxESS data feed. 
 ## Why don't my data yield totals add up?
 FoxESS don't total their data correctly so it shows in the app. For example if you look at the stats on foxesscloud.com for a given day and sum the yield, then switch to monthly view and look at the same day, you will get different values. The data seen in the Energy Stats app comes directly from FoxESS hence we just report their anomaly.
 
+## Why don't my per-string totals add up to my daily PV generation total?
+The PV generation total is stored in your inverter and contains an accurate total. Fox only take string readings every 5 minutes and Energy Stats performs an integration to calculate a daily total. This means that if you have a spike in generation between the 5 minute readings that would only be captured in the inverter total.
+
 ## Could you trigger alerts? e.g. when battery level gets below a specific amount
 No. This requires the data to be fetched very frequently for it to be accurate enough. See Home Assistant above as that has the capability built-in and can send alerts and trigger home automation.
 
