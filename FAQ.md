@@ -1,3 +1,4 @@
+## Can you add more export rates / times of day so the earnings are more accurate?
 The data you see in Energy Stats is only provided by Fox for a whole hour/day/month/year and not stored within the app.
 
 If more time periods were added in Energy Stats it would only let you see more accurate earnings when looking at the data by the hour. e.g. on the stats page for a single day the earning would be more accurate as the data is broken down by hour. However when looking at any period longer than a day the data wouldn't be accurate as the data just reports how much was consumed across the whole day/month/year. This would mean you'd see one earnings amount when looking at a single day, and a different amount when looking at other date periods.
@@ -27,6 +28,9 @@ No. This requires the data to be fetched very frequently for it to be accurate e
 
 ## Could you make my mode schedule change automatically, e.g at a given time?
 No. This requires the app to be constantly running for it to automatically reset the mode at a given time. If the app were to be offline, your phone out of battery etc then it wouldn't be changed. Home Assistant is your best solution for this.
+
+## Why doesn't the widget update more often?
+Android restricts how often a widget can be scheduled for refresh to preserve battery life and network usage. The widget asks Android to update it every 20 minutes but ultimately this is up to your phone to decide if there are sufficient resources available to do so.
 
 ## I've spotted a bug! What should I do?
 Please email me via the settings page link and let me know as much as you can. e.g. OS version, device and full details to recreate the issue such as a video.
